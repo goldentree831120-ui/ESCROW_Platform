@@ -1,8 +1,3 @@
-// Same purpose as defi-portfolio-tracker/contracts/local-compile.js - see
-// that file's header comment. This sandbox blocks binaries.soliditylang.org,
-// so this compiles with the local `solc` npm package instead and writes
-// output straight into artifacts/ in Hardhat's own JSON format. Not needed
-// on a normal machine: `npx hardhat compile` works there out of the box.
 const fs = require("fs");
 const path = require("path");
 const solc = require("solc");
